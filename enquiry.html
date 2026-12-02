@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Enquire Now – Singapore Holiday | TravelVoyage</title>
+        <meta
+            name="description"
+            content="Plan your Singapore holiday with TravelVoyage. Share your travel date, trip type and preferences to get a tailored quote."
+        />
+        <meta name="robots" content="noindex" />
+        <link rel="icon" href="images/logo.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <div class="wrap">
+                <a class="logo" href="index.html" aria-label="TravelVoyage home">
+                    <img src="images/logo-icon.png" alt="" />
+                    <span class="logo-text">
+                        Travel<b>Voyage</b>
+                        <small>Travel hassle free</small>
+                    </span>
+                </a>
+                <a class="back-link" href="index.html">← Back to Home</a>
+            </div>
+        </header>
+
+        <main>
+            <section class="page-top">
+                <div class="wrap">
+                    <div class="eyebrow">Start planning</div>
+                    <h1>Plan Your Singapore Trip</h1>
+                    <p>
+                        Tell us a little about your holiday. Our travel team will help you plan a memorable Singapore
+                        experience, as listed or customised your way.
+                    </p>
+                </div>
+            </section>
+
+            <div class="wrap enquiry-layout">
+                <aside class="enquiry-photo">
+                    <h2>
+                        Your Singapore
+                        <br />
+                        holiday starts here.
+                    </h2>
+                    <ul>
+                        <li>5 Days / 4 Nights itinerary</li>
+                        <li>Private &amp; sharing transfers</li>
+                        <li>Fully customisable plan</li>
+                        <li>Support before &amp; during your trip</li>
+                    </ul>
+                </aside>
+
+                <div class="form-card" id="enquiry-form">
+                    <form id="enq-form" novalidate>
+                        <h2>Enquire Now</h2>
+                        <p class="lead">
+                            Share your details and our travel team will send you a tailored Singapore plan and quote.
+                        </p>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="f-name">
+                                    Full Name
+                                    <i>*</i>
+                                </label>
+                                <input id="f-name" name="name" autocomplete="name" placeholder="Your name" required />
+                                <div class="err">Please enter your name.</div>
+                            </div>
+                            <div class="field">
+                                <label for="f-phone">
+                                    Mobile Number
+                                    <i>*</i>
+                                </label>
+                                <div class="phone-wrap">
+                                    <span>+91</span>
+                                    <input
+                                        id="f-phone"
+                                        name="phone"
+                                        type="tel"
+                                        inputmode="numeric"
+                                        maxlength="10"
+                                        autocomplete="tel-national"
+                                        placeholder="10-digit mobile"
+                                        required
+                                    />
+                                </div>
+                                <div class="err">Enter a valid 10-digit mobile number.</div>
+                            </div>
+                            <div class="field full">
+                                <label for="f-email">
+                                    Email Address
+                                    <i>*</i>
+                                </label>
+                                <input
+                                    id="f-email"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    placeholder="you@example.com"
+                                    required
+                                />
+                                <div class="err">Enter a valid email address.</div>
+                            </div>
+                            <div class="field">
+                                <label for="f-date">
+                                    Travel Date
+                                    <i>*</i>
+                                </label>
+                                <input id="f-date" name="travel_date" type="date" required />
+                                <div class="err">Pick your travel date.</div>
+                            </div>
+                            <div class="field">
+                                <label for="f-trip">
+                                    Trip Type
+                                    <i>*</i>
+                                </label>
+                                <select id="f-trip" name="trip_type" required>
+                                    <option value="">What kind of trip?</option>
+                                    <option>Couple Getaway</option>
+                                    <option>Family Holiday</option>
+                                    <option>Friends Trip</option>
+                                    <option>Honeymoon</option>
+                                    <option>Solo Travel</option>
+                                    <option>Business Trip</option>
+                                </select>
+                                <div class="err">Choose a trip type.</div>
+                            </div>
+                            <div class="field">
+                                <label for="f-pax">
+                                    Number of Travellers
+                                    <i>*</i>
+                                </label>
+                                <select id="f-pax" name="travellers" required>
+                                    <option value="">Select</option>
+                                    <option>1</option>
+                                    <option>2</option>
+                                    <option>3–4</option>
+                                    <option>5–6</option>
+                                    <option>7–10</option>
+                                    <option>10+</option>
+                                </select>
+                                <div class="err">Select number of travellers.</div>
+                            </div>
+                            <div class="field">
+                                <label for="f-city">
+                                    Your City
+                                    <i>*</i>
+                                </label>
+                                <input
+                                    id="f-city"
+                                    name="city"
+                                    autocomplete="address-level2"
+                                    placeholder="e.g. Siliguri"
+                                    required
+                                />
+                                <div class="err">Please enter your city.</div>
+                            </div>
+
+                            <label class="custom-toggle full" for="f-custom">
+                                <input type="checkbox" id="f-custom" name="customise" />
+                                <span>
+                                    Customise the plan myself
+                                    <small>Change days, hotels or attractions to suit you</small>
+                                </span>
+                            </label>
+                            <div class="custom-box" id="custom-box">
+                                <div class="field">
+                                    <label for="f-nights">Trip Length</label>
+                                    <select id="f-nights" name="trip_length">
+                                        <option>5 Days / 4 Nights (as listed)</option>
+                                        <option>4 Days / 3 Nights</option>
+                                        <option>6 Days / 5 Nights</option>
+                                        <option>7 Days / 6 Nights</option>
+                                        <option>Longer</option>
+                                    </select>
+                                </div>
+                                <div class="field">
+                                    <label for="f-hotel">Hotel Category</label>
+                                    <select id="f-hotel" name="hotel_category">
+                                        <option>3 Star</option>
+                                        <option>4 Star</option>
+                                        <option>5 Star</option>
+                                        <option>No preference</option>
+                                    </select>
+                                </div>
+                                <div class="field full">
+                                    <label>Attractions you want</label>
+                                    <div class="chips">
+                                        <label>
+                                            <input type="checkbox" name="attractions" value="Night Safari" checked />
+                                            <span>Night Safari</span>
+                                        </label>
+                                        <label>
+                                            <input
+                                                type="checkbox"
+                                                name="attractions"
+                                                value="Universal Studios"
+                                                checked
+                                            />
+                                            <span>Universal Studios</span>
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="attractions" value="Sentosa" checked />
+                                            <span>Sentosa</span>
+                                        </label>
+                                        <label>
+                                            <input
+                                                type="checkbox"
+                                                name="attractions"
+                                                value="Gardens by the Bay"
+                                                checked
+                                            />
+                                            <span>Gardens by the Bay</span>
+                                        </label>
+                                        <label>
+                                            <input
+                                                type="checkbox"
+                                                name="attractions"
+                                                value="Marina Bay Sands"
+                                                checked
+                                            />
+                                            <span>Marina Bay Sands</span>
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="attractions" value="S.E.A. Aquarium" />
+                                            <span>S.E.A. Aquarium</span>
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="attractions" value="Singapore Zoo" />
+                                            <span>Singapore Zoo</span>
+                                        </label>
+                                        <label>
+                                            <input type="checkbox" name="attractions" value="River Cruise" />
+                                            <span>River Cruise</span>
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="field full">
+                                    <label for="f-notes">Tell us your plan</label>
+                                    <textarea
+                                        id="f-notes"
+                                        name="custom_notes"
+                                        placeholder="e.g. Add Malaysia for 2 days, private transfers, vegetarian meals…"
+                                    ></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-blue wide" type="submit" id="submit-btn">Send Enquiry ⟶</button>
+                        <p class="form-msg" id="form-msg"></p>
+                    </form>
+                    <div id="done-step" hidden>
+                        <div class="success">
+                            <div class="tick">✓</div>
+                            <h2>Enquiry Sent!</h2>
+                            <p>
+                                Thank you, <b id="done-name"></b>. Our travel team will contact you shortly with your Singapore plan and quote.
+                            </p>
+                            <a class="btn-blue" href="index.html">Back to Home</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="wrap">
+                <div class="footer-grid">
+                    <div class="footer-logo"><img src="images/logo.png" alt="TravelVoyage – Travel hassle free" /></div>
+                    <div>
+                        <div class="footer-title">Get in Touch</div>
+                        <a href="tel:+919647428728">☎ +91 96474 28728</a>
+                        <a href="mailto:sales@travelvoyage.in">✉ sales@travelvoyage.in</a>
+                        <p>⌖ Goyal Tower, Mittal Garden, Ward No. 13, Bankim Nagar, Siliguri, WB 734001</p>
+                    </div>
+                    <div>
+                        <div class="footer-title">Follow Us</div>
+                        <div class="socials">
+                            <a
+                                href="https://www.instagram.com/travelvoyage.in/"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="Instagram"
+                            >
+                                <img src="images/icon-instagram.png" alt="" />
+                            </a>
+                            <a
+                                href="https://www.facebook.com/travelvoyage00"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="Facebook"
+                            >
+                                <img src="images/icon-facebook.png" alt="" />
+                            </a>
+                            <a
+                                href="https://in.linkedin.com/company/travel-voyage00"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="LinkedIn"
+                            >
+                                <img src="images/icon-linkedin.png" alt="" />
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    ©
+                    <span id="year"></span>
+                    TravelVoyage. All rights reserved.
+                </div>
+            </div>
+        </footer>
+
+        <script>
+            const ENQUIRY_EMAIL = "sales@travelvoyage.in";
+            const ENQUIRY_URL = "https://formsubmit.co/ajax/" + ENQUIRY_EMAIL;
+
+            const $ = (s) => document.querySelector(s);
+            const form = $("#enq-form");
+            const doneStep = $("#done-step");
+            const msg = $("#form-msg");
+
+            $("#year").textContent = new Date().getFullYear();
+
+            const today = new Date();
+            today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+            $("#f-date").min = today.toISOString().slice(0, 10);
+
+            function toggleCustom() {
+                $("#custom-box").classList.toggle("show", $("#f-custom").checked);
+            }
+            $("#f-custom").addEventListener("change", toggleCustom);
+            if (location.hash === "#customise") {
+                $("#f-custom").checked = true;
+                toggleCustom();
+            }
+
+            $("#f-phone").addEventListener("input", (e) => {
+                e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
+            });
+
+            const rules = {
+                name: (v) => v.trim().length >= 2,
+                phone: (v) => /^[6-9]\d{9}$/.test(v),
+                email: (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()),
+                travel_date: (v) => !!v && v >= $("#f-date").min,
+                trip_type: (v) => !!v,
+                travellers: (v) => !!v,
+                city: (v) => v.trim().length >= 2,
+            };
+
+            function validate() {
+                let ok = true;
+                let first = null;
+                for (const [name, test] of Object.entries(rules)) {
+                    const el = form.elements[name];
+                    const field = el.closest(".field");
+                    const good = test(el.value);
+                    field.classList.toggle("invalid", !good);
+                    if (!good) {
+                        ok = false;
+                        first = first || el;
+                    }
+                }
+                if (first) first.focus();
+                return ok;
+            }
+
+            function clearError(e) {
+                const field = e.target.closest(".field");
+                if (field) field.classList.remove("invalid");
+            }
+            form.addEventListener("input", clearError);
+            form.addEventListener("change", clearError);
+
+            function collect() {
+                const fd = new FormData(form);
+                const data = {};
+                for (const [k, v] of fd) {
+                    data[k] = data[k] ? [].concat(data[k], v) : v;
+                }
+                data.phone = "+91" + data.phone;
+                data.customise = $("#f-custom").checked ? "Yes" : "No";
+                if (data.customise === "No") {
+                    ["trip_length", "hotel_category", "attractions", "custom_notes"].forEach((k) => delete data[k]);
+                }
+                if (Array.isArray(data.attractions)) {
+                    data.attractions = data.attractions.join(", ");
+                }
+                data._subject = "New Singapore enquiry from " + data.name;
+                data._template = "table";
+                data._captcha = "false";
+                return data;
+            }
+
+            form.addEventListener("submit", async (e) => {
+                e.preventDefault();
+                msg.textContent = "";
+                if (!validate()) return;
+                const data = collect();
+                const btn = $("#submit-btn");
+                btn.disabled = true;
+                btn.textContent = "Sending…";
+                try {
+                    const res = await fetch(ENQUIRY_URL, {
+                        method: "POST",
+                        headers: { "Content-Type": "application/json", Accept: "application/json" },
+                        body: JSON.stringify(data),
+                    });
+                    if (!res.ok) throw new Error("Request failed");
+                    $("#done-name").textContent = data.name.split(" ")[0];
+                    form.hidden = true;
+                    doneStep.hidden = false;
+                    $("#enquiry-form").scrollIntoView({ behavior: "smooth" });
+                } catch {
+                    msg.textContent = "Sorry, your enquiry could not be sent. Please call us on +91 96474 28728.";
+                }
+                btn.disabled = false;
+                btn.textContent = "Send Enquiry ⟶";
+            });
+        </script>
+    </body>
+</html>
